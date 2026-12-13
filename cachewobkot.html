@@ -3,30 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by MGstore</title>
+<title>7.00- 14.02 Webkit by MGstore</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="quiet">
 
   <div id="Header">
     <img src="logo.png" alt="MG Store Logo" class="brand-logo">
-    <div class="badge"><span class="dot"></span> Offline Cache Installer</div>
+    <div class="badge"><span class="dot"></span> PS4 7.00 - 14.02 </div>
     <h1 class="title">Webkit AfterGlow by MGstore</h1>
-    <p class="subtitle">PS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by GamerHack</p>
+    <p class="subtitle"></p>
   </div>
 
   <div id="main-content">
-    <div id="msgs">Starting Cache Installation...</div>
+    <div id="msgs">Memulai Instalasi Cache...</div>
   </div>
 
   <footer>
     <div class="credits">
-      Special Thanks:
-      <a href="https://twitter.com/_AlAzif">@_AlAzif</a>
-      <span class="credit-name">ChendoChap</span>
-      <a href="https://x.com/Kameleonre_">@Kameleonre_</a>
-      <span class="credit-name">SiSTR0</span>
-      <span class="credit-name">Abc</span>
+      TERIMA KASIH KEPADA:
+      <span class="credit-item">GamerHack93</span>
+      <span class="credit-item">sleirsgoevy</span>
+      <span class="credit-item">TheFlow</span>
+      <span class="credit-item">Flatz</span>
+      <span class="credit-item">Egycnq</span>
+      <span class="credit-item">Jordy</span>
+      <span class="credit-item">Sonic-Iso</span>
+      <span class="credit-item">Abc</span>
+      <span class="credit-item">Ufm42</span>
+      <span class="credit-item">Prb29327239</span>
+      <span class="credit-item">Feyzee61</span>
+      <span class="credit-item">AlAzif</span>
+      <span class="credit-item">ChendoChap</span>
+      <span class="credit-item">Kameleonre_</span>
+      <span class="credit-item">SiSTR0</span>
     </div>
     <p>Powered by <span>MGstore</span></p>
   </footer>
@@ -38,19 +48,19 @@ history.go(-histlength);
 
 function DLProgress(e){
   Percent=(Math.round(e.loaded / e.total * 100));
-  window.msgs.innerHTML="Installing Offline Cache: " + Percent + "%";
+  window.msgs.innerHTML="Menginstal Cache Offline: " + Percent + "%";
 }
-function DisplayCacheProgress(){
-  window.msgs.innerHTML="Cache Installed Successfully ✔";
-  setTimeout(function(){
+function DisplayCacheProgress() {
+  window.msgs.innerHTML = "Cache Berhasil Diinstal";
+  setTimeout(function () {
     window.location.replace("index.html");
-  },1500);
+  }, 1500);
 }
 window.applicationCache.addEventListener("progress",DLProgress,false);
 window.applicationCache.oncached=function(e){DisplayCacheProgress();};
 window.applicationCache.onupdateready=function(e){DisplayCacheProgress();};
 window.applicationCache.onerror=function(e){
-  window.msgs.innerHTML="Error Installing Cache! - Clear and Re-Open Your Browser ...";
+  window.msgs.innerHTML = "Kesalahan Saat Menginstal Cache! - Bersihkan dan Buka Kembali Browser Anda ...";
 };
 </script>
 </body>
